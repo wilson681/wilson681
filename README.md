@@ -1,24 +1,29 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/wilson-dark-still.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/wilson-light-still.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wilson-dark.svg">
+  <img src="./assets/wilson-light.svg" width="100%" alt="Wilson Lim. — Software Developer">
+</picture>
 
-<h3><code>wilson681@github ~ $ ./contributions.sh</code></h3>
-<img src="./contrib-heatmap.svg" width="860" alt="wilson681's real GitHub contribution calendar, updated daily" />
+## <img src="./assets/sprout.svg" width="18" alt=""> About me
 
-<br><br>
+I’m Wilson. I build web apps and like to explore how algorithms work, especially when it comes to picking a movie.
 
-<h3><code>wilson681@github ~ $ whoami</code></h3>
-<table>
-  <tr>
-    <td valign="top"><img src="./avi-ascii.svg" width="370" alt="My GitHub avatar, typed as monochrome ASCII art" /></td>
-    <td valign="top"><img src="./info-card.svg" width="490" alt="neww (@wilson681) — Python, Java, PHP, and web projects" /></td>
-  </tr>
-</table>
+## <img src="./assets/sprout.svg" width="18" alt=""> Featured projects
 
-<br>
+**[MovieMind](https://github.com/wilson681/aiqa-github)** &nbsp; · &nbsp; Python, Streamlit<br>
+Compare four recommendation methods side by side using the same MovieLens profile.
 
-<h3><code>wilson681@github ~ $ ls projects/</code></h3>
+**[QTIME](https://github.com/wilson681/Online-Shopping-System-Watch-)** &nbsp; · &nbsp; PHP, MySQL<br>
+An online watch store with product filters, a shopping cart, checkout and catalog management.
 
-[Shopping System](https://github.com/wilson681/Online-Shopping-System-Watch-) · [Job Recruitment](https://github.com/wilson681/Job-Recruitment-Assignment) · [AIQA](https://github.com/wilson681/aiqa-github)
+**[TAR UMT Resorts](https://github.com/wilson681/dasavljava)** &nbsp; · &nbsp; Java<br>
+A front desk system that uses a hash table for guest lookups and tracks room bookings.
 
-<sub>Self-contained SVGs · Real GitHub activity · Refreshed daily</sub>
+## <img src="./assets/sprout.svg" width="18" alt=""> Tech stack
 
-</div>
+**Languages** &nbsp; Python · Java · PHP · JavaScript<br>
+**Web** &nbsp; HTML · CSS · Streamlit<br>
+**Database** &nbsp; MySQL
+
+[@wilson681](https://github.com/wilson681) · [Repositories](https://github.com/wilson681?tab=repositories) · [Contributions](https://github.com/wilson681#js-contribution-activity-description)
