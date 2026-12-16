@@ -11,13 +11,13 @@ I’m Wilson. I build web apps and like to explore how algorithms work, especial
 
 ## <img src="./assets/sprout.svg" width="18" alt=""> Featured projects
 
-**[MovieMind](https://github.com/wilson681/aiqa-github)** &nbsp; · &nbsp; Python, Streamlit<br>
+**[MovieMind](https://github.com/wilson681/moviemind)** &nbsp; · &nbsp; Python, Streamlit<br>
 Compare four recommendation methods side by side using the same MovieLens profile.
 
-**[QTIME](https://github.com/wilson681/Online-Shopping-System-Watch-)** &nbsp; · &nbsp; PHP, MySQL<br>
+**[QTIME](https://github.com/wilson681/qtime)** &nbsp; · &nbsp; PHP, MySQL<br>
 An online watch store with product filters, a shopping cart, checkout and catalog management.
 
-**[TAR UMT Resorts](https://github.com/wilson681/dasavljava)** &nbsp; · &nbsp; Java<br>
+**[TAR UMT Resorts](https://github.com/wilson681/resort-management-system)** &nbsp; · &nbsp; Java<br>
 A front desk system that uses a hash table for guest lookups and tracks room bookings.
 
 ## <img src="./assets/sprout.svg" width="18" alt=""> Tech stack
